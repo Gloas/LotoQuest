@@ -22,7 +22,7 @@
         "monolog/monolog": "^2.8 || ^3.0",
         "php-di/php-di": "^6.4 || ^7.0",
         "slim/psr7": "^1.5",
-        "slim/slim": "^4.15.3",
+        "slim/slim": "^4.16.3",
         "twbs/bootstrap": "^5.3.8"
     },
     "require-dev": {
