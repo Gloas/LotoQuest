@@ -20,7 +20,7 @@
         "ext-json": "*",
         "akrabat/rka-slim-session-middleware": "^3.0",
         "monolog/monolog": "^2.8 || ^3.0",
-        "php-di/php-di": "^6.4 || ^7.0",
+        "php-di/php-di": "^7.1.2",
         "slim/psr7": "^1.5",
         "slim/slim": "^4.15.3",
         "twbs/bootstrap": "^5.3.8"
